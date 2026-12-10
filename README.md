@@ -11,6 +11,10 @@ Windows SmartScreen may warn because the file isn't signed: click **More info â†
 
 ![Meeting Deck](screenshot.png)
 
+If Meeting Deck saves you a few fumbles mid-meeting, you can [buy me a coffee](https://buymeacoffee.com/krabbzdev).
+
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/krabbzdev)
+
 ## What it does
 
 - **Works with Zoom and Teams.** It finds your meeting even when it's behind other windows, sends the right
@@ -51,5 +55,9 @@ deck presses Teams' own buttons. A badge at the top says **Teams** or **Zoom**.
   the button still works.
 - Settings are kept in `%APPDATA%\MeetingDeck`. Right-click â†’ **Start with Windows** to launch it at sign-in.
 - Every version is listed under [Releases](https://github.com/krabbzdev/KrabbzDev-MeetingDeck-releases/releases).
+
+## License
+
+Meeting Deck uses the [Meeting Deck Beer-Ware License](LICENSE). Use it, change it and share it however you like, as long as you keep the license notice and credit KrabbzDev. If you think it's worth it, you can buy me a beer.
 
 Made by KrabbzDev.
