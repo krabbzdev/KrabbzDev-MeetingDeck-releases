@@ -1,7 +1,52 @@
-# Meeting Deck releases
+# Meeting Deck
 
-Download **MeetingDeck.exe** from the [latest release](https://github.com/krabbzdev/KrabbzDev-MeetingDeck-releases/releases/latest) and double-click it. It updates itself after that.
+**A small always-on-top button deck for Zoom and Microsoft Teams meetings on Windows.**
+Mute, camera, raise hand, share, chat, people, thumbs up and leave: one click, or one hotkey,
+whichever meeting you're in.
 
-Meeting Deck is an always-on-top button deck for Zoom and Microsoft Teams meetings on Windows: mute, camera, raise hand, share, chat, people, thumbs up and leave.
+## [⬇ Download MeetingDeck.exe](https://github.com/krabbzdev/KrabbzDev-MeetingDeck-releases/releases/latest/download/MeetingDeck.exe)
 
-Windows SmartScreen may warn because the file is not signed. Click **More info, then Run anyway**.
+Put it anywhere (Desktop, a tools folder) and double-click it. Nothing to install, and it **updates itself**.
+Windows SmartScreen may warn because the file isn't signed: click **More info → Run anyway**.
+
+![Meeting Deck](screenshot.png)
+
+## What it does
+
+- **Works with Zoom and Teams.** It finds your meeting even when it's behind other windows, sends the right
+  shortcut, and puts you back where you were. Clicking the deck never takes focus from your work.
+- **Shows what's on:** red **Muted**, green **Mic Live / Cam On / Sharing**, yellow **Hand Up**. The border glows
+  when it finds a meeting.
+- **Leave** needs two clicks, so you can't hang up by accident.
+- **Hotkeys for every button**, so a macro key, mouse button or Stream Deck can press them.
+- **Sizes:** Normal, Large or Extra large (right-click → Size). Drag it anywhere; it remembers.
+- **Updates itself:** the footer shows your version and an **Update** button when a new one is out.
+
+## Hotkeys
+
+They work from any app. Change them with right-click → **Hotkeys…**. F13–F20 aren't on normal keyboards, so
+they're ideal for macro pads and Stream Deck *Hotkey* actions.
+
+| Button | Hotkey | Macro key |
+| --- | --- | --- |
+| Mute/Unmute | Ctrl+Alt+M | F13 |
+| Cam On/Off | Ctrl+Alt+V | F14 |
+| Raise/Lower hand | Ctrl+Alt+H | F15 |
+| Share/Stop | Ctrl+Alt+S | F16 |
+| Chat (Zoom) | Ctrl+Alt+C | F17 |
+| People (Zoom) | Ctrl+Alt+P | F18 |
+| Thumbs Up (Zoom) | Ctrl+Alt+T | F19 |
+| Leave (press twice) | Ctrl+Alt+L | F20 |
+| Show/hide deck | Ctrl+Alt+D | |
+
+Chat, People and Thumbs Up are Zoom only: Teams has no keyboard shortcut for them.
+
+## Good to know
+
+- Use the Zoom or Teams **desktop app**, not a browser tab.
+- The deck reads the labels on Zoom's and Teams' own buttons to color its tiles; if a color looks wrong,
+  the button still works.
+- Settings are kept in `%APPDATA%\MeetingDeck`. Right-click → **Start with Windows** to launch it at sign-in.
+- Every version is listed under [Releases](https://github.com/krabbzdev/KrabbzDev-MeetingDeck-releases/releases).
+
+Made by KrabbzDev.
