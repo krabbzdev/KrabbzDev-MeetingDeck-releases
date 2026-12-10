@@ -35,15 +35,14 @@ they're ideal for macro pads and Stream Deck *Hotkey* actions.
 | Cam On/Off | Ctrl+Alt+V | F14 |
 | Raise/Lower hand | Ctrl+Alt+H | F15 |
 | Share/Stop | Ctrl+Alt+S | F16 |
-| Chat (Zoom) / Background (Teams) | Ctrl+Alt+C | F17 |
-| People (Zoom) / Admit from lobby (Teams) | Ctrl+Alt+P | F18 |
-| Thumbs Up (Zoom) | Ctrl+Alt+T | F19 |
+| Chat | Ctrl+Alt+C | F17 |
+| People | Ctrl+Alt+P | F18 |
+| Thumbs Up | Ctrl+Alt+T | F19 |
 | Leave (press twice) | Ctrl+Alt+L | F20 |
 | Show/hide deck | Ctrl+Alt+D | |
 
-The deck shows the buttons for the meeting you're in: in Teams, Chat and People become **Background** and
-**Admit** (Teams has no shortcut for its chat or people panels), and Thumbs Up is dimmed. A badge at the top
-says **Teams** or **Zoom**.
+Every button works in both apps. Teams has no keyboard shortcut for Chat, People or reactions, so for those the
+deck presses Teams' own buttons. A badge at the top says **Teams** or **Zoom**.
 
 ## Good to know
 
