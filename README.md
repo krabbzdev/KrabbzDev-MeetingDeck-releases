@@ -6,7 +6,7 @@ whichever meeting you're in.
 
 ## [⬇ Download MeetingDeck.exe](https://github.com/krabbzdev/KrabbzDev-MeetingDeck-releases/releases/latest/download/MeetingDeck.exe)
 
-Put it anywhere (Desktop, a tools folder) and double-click it. Nothing to install, and it **updates itself**.
+Double-click it. The first time, it offers to **install for your Windows user** (`%LOCALAPPDATA%\Programs\MeetingDeck`, Start menu shortcut, no admin needed); after that you can delete the downloaded copy. It **updates itself**.
 Windows SmartScreen may warn because the file isn't signed: click **More info → Run anyway**.
 
 ![Meeting Deck](screenshot.png)
