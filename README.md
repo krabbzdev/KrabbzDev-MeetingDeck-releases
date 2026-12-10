@@ -21,6 +21,10 @@ If Meeting Deck saves you a few fumbles mid-meeting, you can [buy me a coffee](h
   shortcut, and puts you back where you were. Clicking the deck never takes focus from your work.
 - **Shows what's on:** red **Muted**, green **Mic Live / Cam On / Sharing**, yellow **Hand Up**. The border glows
   when it finds a meeting.
+- **Tray icon:** click the hand icon in the tray to show or hide the deck; right-click it for Settings, updates
+  and **Quit**. The deck's ✕ hides it to the tray.
+- **Minimize:** the **–** button (or double-click the title) shrinks the deck to just its title bar; **▢** brings it back.
+  Hotkeys keep working.
 - **Leave** needs two clicks, so you can't hang up by accident.
 - **Hotkeys for every button**, so a macro key, mouse button or Stream Deck can press them.
 - **Settings (⚙):** size slider (70–200%) with Normal / Large / Extra large presets, opacity, colors, Start with
