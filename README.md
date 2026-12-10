@@ -57,7 +57,7 @@ deck presses Teams' own buttons. A badge at the top says **Teams** or **Zoom**.
 - Use the Zoom or Teams **desktop app**, not a browser tab.
 - The deck reads the labels on Zoom's and Teams' own buttons to color its tiles; if a color looks wrong,
   the button still works.
-- Settings are kept in `%APPDATA%\MeetingDeck`. Right-click → **Start with Windows** to launch it at sign-in.
+- Settings are kept in `%APPDATA%\MeetingDeck`. It **starts with Windows** by default; untick that in Settings if you'd rather not.
 - Every version is listed under [Releases](https://github.com/krabbzdev/KrabbzDev-MeetingDeck-releases/releases).
 
 ## License
