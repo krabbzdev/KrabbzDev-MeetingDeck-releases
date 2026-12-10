@@ -19,7 +19,9 @@ Windows SmartScreen may warn because the file isn't signed: click **More info �
   when it finds a meeting.
 - **Leave** needs two clicks, so you can't hang up by accident.
 - **Hotkeys for every button**, so a macro key, mouse button or Stream Deck can press them.
-- **Sizes:** Normal, Large or Extra large (right-click → Size). Drag it anywhere; it remembers.
+- **Settings (⚙):** size slider (70–200%) with Normal / Large / Extra large presets, opacity, colors, Start with
+  Windows and hotkeys. Drag the deck anywhere; it remembers.
+- **Both apps open?** Click the Teams/Zoom badge to switch which meeting the deck drives.
 - **Updates itself:** the footer shows your version and an **Update** button when a new one is out.
 
 ## Hotkeys
