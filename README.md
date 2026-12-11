@@ -30,7 +30,30 @@ If Meeting Deck saves you a few fumbles mid-meeting, you can [buy me a coffee](h
 - **Settings (⚙):** size slider (70–200%) with Normal / Large / Extra large presets, opacity, colors, Start with
   Windows and hotkeys. Drag the deck anywhere; it remembers.
 - **Both apps open?** Click the Teams/Zoom badge to switch which meeting the deck drives.
+- **Up Next from your calendar:** your next Teams or Zoom meeting with a countdown and **Join**, plus the rest
+  of today. **Themes** to pick from.
 - **Updates itself:** the footer shows your version and an **Update** button when a new one is out.
+
+## Calendar: Up Next and Later today
+
+Turn on in ⚙ Settings → **Calendar (Microsoft 365)**. The card on the right shows your **next meeting**
+(or the one in progress) with a countdown and a **Join** button that opens it straight in Teams or Zoom.
+**Later today** under the buttons lists the rest of the day (choose 0–6 rows).
+
+- **Sign-in:** click **Connect** and sign in once with your work account in the browser. Meeting Deck reads
+  **only your own calendar, read-only** (Microsoft Graph `Calendars.Read`). The sign-in is kept encrypted for
+  your Windows user on this PC. Nothing is sent anywhere except Microsoft.
+- **Your organization's app:** it uses the same Microsoft 365 (Entra) app registration as BusyLightz. If
+  BusyLightz is set up on the PC, the IDs are found automatically; otherwise paste the **App (client) ID** and
+  **Directory (tenant) ID** from IT into Settings. The app registration needs delegated `Calendars.Read` and the
+  redirect URI `http://localhost` (Public client/native).
+- **Join links:** Teams meetings open in Teams; Zoom links found in the invite (location or body) open in Zoom.
+
+## Themes
+
+⚙ Settings → **Theme**: ShowTech Blue, Midnight, Teams Purple, Graphite, Light or High Contrast.
+
+![Themes](themes.png)
 
 ## Hotkeys
 
