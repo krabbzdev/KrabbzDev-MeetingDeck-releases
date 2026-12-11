@@ -30,25 +30,28 @@ If Meeting Deck saves you a few fumbles mid-meeting, you can [buy me a coffee](h
 - **Settings (⚙):** size slider (70–200%) with Normal / Large / Extra large presets, opacity, colors, Start with
   Windows and hotkeys. Drag the deck anywhere; it remembers.
 - **Both apps open?** Click the Teams/Zoom badge to switch which meeting the deck drives.
-- **Custom buttons:** add your own to open apps, folders or websites, or send any shortcut.
+- **Make it yours:** add buttons, rename, recolor, reorder or hide any of them, and pick colors for muted/live.
+- **Date, time and weather** in the title bar.
 - **Up Next from your calendar:** your next Teams or Zoom meeting with a countdown and **Join**, plus the rest
   of today. **Themes** to pick from.
 - **Updates itself:** the footer shows your version and an **Update** button when a new one is out.
 
-## Custom buttons
+## Your buttons
 
-Add your own buttons, like a dock or Stream Deck: click the **＋ Add button** tile (or ⚙ Settings →
-**Add a custom button…**). Pick an icon, a label and what it does:
+⚙ Settings → **Buttons** lists every button, built-in and your own:
 
-| Does | Example |
-| --- | --- |
-| Open an app, file or folder | Excel, a client folder, a PDF (use **File…** or **Folder…**) |
-| Open a website | `https://showhud.showtechsolutions.com`, `mailto:` links |
-| Send keys to the window I'm in | `Ctrl+Shift+S` in whatever app you're using |
-| Send keys to the meeting | Any Zoom or Teams shortcut, e.g. `Alt+R` to record in Zoom |
+- **Reorder** with the ▲▼ arrows, **show or hide** with the switch (hidden buttons keep their hotkeys).
+- **Edit** a button to change its **name, icon and color**. Mute, Camera, Hand and Share also have
+  **state colors**: what they turn when you're muted or live, camera on or off, hand up or down, sharing or not.
+- **＋ Add a button** for your own: open an app, file, folder or website, or send any keys to the window you're
+  in or to the meeting. Each can have its own hotkey (e.g. F21) for macro keys.
+- Right-click any button on the deck for **Edit, Move left/right, Hide** (and **Remove** for your own).
 
-Each one can have its own **hotkey** (e.g. F21) for macro keys. Right-click a custom button to **Edit**,
-**Move left/right** or **Remove** it. Up to 16. Hide the ＋ tile in Settings once you're set up.
+## Title bar: date, time and weather
+
+The title bar shows the date and time, and the current weather once you set a place in ⚙ Settings →
+**Appearance → Title bar** (a city like "Clearwater, FL" or a ZIP code; °F or °C). Weather comes from
+[Open-Meteo](https://open-meteo.com) and refreshes every 15 minutes. Either can be turned off.
 
 ## Calendar: Up Next and Later today
 
