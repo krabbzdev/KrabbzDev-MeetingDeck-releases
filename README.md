@@ -30,9 +30,25 @@ If Meeting Deck saves you a few fumbles mid-meeting, you can [buy me a coffee](h
 - **Settings (⚙):** size slider (70–200%) with Normal / Large / Extra large presets, opacity, colors, Start with
   Windows and hotkeys. Drag the deck anywhere; it remembers.
 - **Both apps open?** Click the Teams/Zoom badge to switch which meeting the deck drives.
+- **Custom buttons:** add your own to open apps, folders or websites, or send any shortcut.
 - **Up Next from your calendar:** your next Teams or Zoom meeting with a countdown and **Join**, plus the rest
   of today. **Themes** to pick from.
 - **Updates itself:** the footer shows your version and an **Update** button when a new one is out.
+
+## Custom buttons
+
+Add your own buttons, like a dock or Stream Deck: click the **＋ Add button** tile (or ⚙ Settings →
+**Add a custom button…**). Pick an icon, a label and what it does:
+
+| Does | Example |
+| --- | --- |
+| Open an app, file or folder | Excel, a client folder, a PDF (use **File…** or **Folder…**) |
+| Open a website | `https://showhud.showtechsolutions.com`, `mailto:` links |
+| Send keys to the window I'm in | `Ctrl+Shift+S` in whatever app you're using |
+| Send keys to the meeting | Any Zoom or Teams shortcut, e.g. `Alt+R` to record in Zoom |
+
+Each one can have its own **hotkey** (e.g. F21) for macro keys. Right-click a custom button to **Edit**,
+**Move left/right** or **Remove** it. Up to 16. Hide the ＋ tile in Settings once you're set up.
 
 ## Calendar: Up Next and Later today
 
